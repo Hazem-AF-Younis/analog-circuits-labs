@@ -1,3 +1,5 @@
+> **Moved:** this course now lives in [uw-platteville-ee-coursework](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/analog), with my other UW–Platteville coursework. This repository is archived.
+
 # Analog circuits labs (UW–Platteville, 2016–2017)
 
 My lab reports, pre-labs, hand calculations, circuit simulation files (`.cpr`) and bench measurements from two University of Wisconsin–Platteville courses. Each lab was designed by hand, simulated, then built and measured.
